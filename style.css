@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  background-image: url("bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: Arial, sans-serif;
+}
+button {
+  padding: 15px 35px;
+  font-size: 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* YES button */
+.yes-button {
+  background-color: #28a745; /* green */
+  color: white;
+}
+
+/* NO button */
+.no-button {
+  background-color: #dc3545; /* red */
+  color: white;
+}
+
+/* Tap / hover effect */
+button:active {
+  transform: scale(0.95);
+}
+.yes-button {
+  box-shadow: 0 0 20px rgba(40, 167, 69, 0.7);
+}
+.no-button {
+  opacity: 0.85;
+}
